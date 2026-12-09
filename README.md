@@ -22,4 +22,4 @@ The repository's `source/` directory and the release asset `mister-shutdown-corr
 
 The Main fork declares GPL-3.0; see `LICENSE` and `source/LICENSE` for license text, copyright and redistribution conditions. Third-party components included under `source/` retain their upstream notices and licenses; consult their directories before redistribution. The separately authored shutdown shell script is provided under GPL-3.0-or-later. No association with or endorsement from upstream developers is implied.
 
-Run `sha256sum -c SHA256SUMS` in the extracted installer folder to verify binary and script. Download the corresponding-source archive into the same folder and run `sha256sum -c SOURCE-SHA256SUMS` to verify its digest.
+On a computer, download both release archives and `RELEASE_SHA256SUMS` into one directory and run `sha256sum -c RELEASE_SHA256SUMS`. Then run `sha256sum -c SHA256SUMS` in the extracted installer folder to verify its binary and script. If you also put the corresponding-source archive in that folder, run `sha256sum -c SOURCE-SHA256SUMS` to verify its digest.
