@@ -1,0 +1,5 @@
+/build-verify.log
+/commit-verify.log
+/source/bin/
+/mister-shutdown-corresponding-source.tar.gz
+/*.zip

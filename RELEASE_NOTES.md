@@ -1,0 +1,5 @@
+# v0.1.0 — Unofficial MiSTer safe shutdown menu
+
+Adds **System Settings → Shutdown** beside Zaparoo, with a default-No confirmation. After Yes, the script stops Zaparoo, syncs the SD card, waits seven additional seconds while a single “Please wait” and spinner remain visible, then displays “DATA SYNCED — Safe to remove power now” and requests Linux poweroff. The DE10-Nano does not disconnect its own power.
+
+Download `mister-safe-shutdown-v0.1.0.zip` for the installer, `mister-shutdown-corresponding-source.tar.gz` for GPLv3 corresponding source, and `SHA256SUMS` / `SOURCE-SHA256SUMS` to verify assets. **This is an unofficial build** of ZaparooProject/Main_MiSTer, not an upstream Zaparoo release. The installer only supports MiSTer systems using `main=zaparoo/MiSTer_Zaparoo` and refuses unrecognized custom Main versions unless their owners explicitly opt in. Back up the SD card before installing; follow README.md for compatibility, rollback and restart instructions. Installation never initiates shutdown.
