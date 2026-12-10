@@ -1,4 +1,6 @@
-# MiSTer safe-shutdown Main (unofficial)
+# MiSTer safe-shutdown Main (legacy custom edition)
+
+> **Looking for a standalone release for stock MiSTer?** Use [chapas/mister-standalone-shutdown](https://github.com/chapas/mister-standalone-shutdown) instead. This repository's v0.1.0 is a legacy custom-Main-only prerelease and requires its separate service; it is not the stock edition.
 
 **Unofficial community build, not endorsed by MiSTer or Zaparoo.** This package replaces the selected Zaparoo custom Main executable and adds an explicitly selected `Scripts/4_Shutdown.sh`. It does **not** schedule or automatically trigger shutdown. The DE10-Nano does not disconnect its own power: wait for the safe-to-power-off message before unplugging power. Keep a second way to recover the FAT card before installation.
 
